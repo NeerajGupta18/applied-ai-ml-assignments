@@ -1,0 +1,23 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data / model artifacts generated when running the notebooks
+*.avi
+*.mp4
+mlruns/
+mlops_pipeline/
+mlops_pipeline_bundle.zip
+data/
+*.zip
+*.h5
+*.pt
+*.pth
+
+# OS
+.DS_Store

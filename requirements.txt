@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+opencv-python
+imutils
+tensorflow
+torch
+torchvision
+mlflow
+shap

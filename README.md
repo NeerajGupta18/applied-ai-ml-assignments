@@ -1,35 +1,69 @@
-# Applied AI & ML Assignments — Automotive Track
+<h1 align="center">🚘 Applied AI & ML Assignments — Automotive Track</h1>
+<p align="center"><em>Ten end-to-end ML, deep learning and computer vision projects with an automotive and ADAS theme, from mileage regression to an MLOps pipeline.</em></p>
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue)
-![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-1.3+-orange)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red)
-![OpenCV](https://img.shields.io/badge/OpenCV-4.8+-green)
-
-Ten end-to-end ML/DL/CV projects — regression, genetic algorithms, CNNs, LSTM sentiment analysis, OpenCV detection, explainable AI, and an MLOps pipeline — completed as part of the Tata Technologies Applied AI & ML curriculum, with an automotive/ADAS theme throughout.
-
----
-
-## 📁 Assignment Index
-
-| Assignment | Topic / Title | Key Methodology & Models | Primary Tools | Directory Link |
-|---|---|---|---|---|
-| Assignment 1 | ML Model for Car Mileage Estimation | Regression (Linear Regression), EDA, Feature Scaling | Scikit-Learn, Seaborn | [🔗 Assignment 1](./Assignment%201) |
-| Assignment 2 | Simulated Driving Agent Behavior | 2D Track Simulation, Ray-cast Sensors, Genetic Algorithm (Selection, Crossover, Mutation) | NumPy, Matplotlib | [🔗 Assignment 2](./Assignment%202) |
-| Assignment 3 | Data Cleaning & Preprocessing Techniques | Median/KNN Imputation, IQR/Z-Score Outlier Detection, Scaler Comparison Pipeline | Pandas, Scikit-Learn | [🔗 Assignment 3](./Assignment%203) |
-| Assignment 4 | Vehicle Price Prediction | Multi-Factor Depreciation Analytics, Ensembles (Random Forest, Gradient Boosting) | Scikit-Learn, Pandas | [🔗 Assignment 4](./Assignment%204) |
-| Assignment 5 | Predictive Maintenance from Sensor Logs | Sensor Telemetry Classification, Class-Balanced RF/GB, ROC-AUC | Scikit-Learn, Seaborn | [🔗 Assignment 5](./Assignment%205) |
-| Assignment 6 | Traffic Sign Classification using CNN | Deep CNN (Conv2D, BatchNorm, MaxPool, Dropout), 43 GTSRB Classes | PyTorch, TorchVision | [🔗 Assignment 6](./Assignment%206) |
-| Assignment 7 | Pedestrian Detection using OpenCV | HOG + Dalal-Triggs Linear SVM, Multi-scale NMS | OpenCV, NumPy | [🔗 Assignment 7](./Assignment%207) |
-| Assignment 8 | Sentiment Analysis using LSTM | Bidirectional LSTM, Word Embeddings, Vehicle Feedback Sentiment | TensorFlow/Keras, NLP | [🔗 Assignment 8](./Assignment%208) |
-| Assignment 9 | Feature Importance Visualization | Explainable AI (XAI): Impurity-Based, Permutation, SHAP, PDP | Scikit-Learn, SHAP | [🔗 Assignment 9](./Assignment%209) |
-| Assignment 10 | MLOps Workflow Simulation | MLflow Tracking, Model Registry Quality Gates, Dockerfile & CI/CD | MLflow, Docker | [🔗 Assignment 10](./Assignment%2010) |
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-Colab%20notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-CNN-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-LSTM-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-HOG%20%2B%20SVM-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/SHAP-explainable%20AI-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MLflow-MLOps-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASSIGNMENTS-10%2F10-2ea44f?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-COMPLETE-2ea44f?style=for-the-badge" />
+</p>
 
 ---
 
-## 📂 Repository Directory Structure
+## 📌 Overview
+
+Ten **end-to-end ML / DL / CV projects** completed as part of the Tata Technologies Applied AI & ML curriculum, each
+with an **automotive or ADAS theme**: regression, genetic algorithms, data cleaning, ensembles, predictive
+maintenance, CNNs, OpenCV detection, LSTM sentiment analysis, explainable AI and an MLOps pipeline.
+
+Every assignment is a **self-contained notebook** that runs top to bottom in Google Colab. No manual dataset upload is
+needed: data is either generated in code or downloaded automatically from a public source inside the notebook.
+
+---
+
+## ✅ What's built
+
+| # | Assignment | Key methods & models | Primary tools | Notebook |
+|---|------------|----------------------|---------------|----------|
+| 1 | ⛽ **Car Mileage Estimation** | Linear regression, EDA, feature scaling | scikit-learn, Seaborn | [📓 Open](<Assignment 1/ML_Model_for_Car_Mileage_Estimation.ipynb>) |
+| 2 | 🏎️ **Simulated Driving Agent Behaviour** | 2D track simulation, ray-cast sensors, genetic algorithm *(selection, crossover, mutation)* | NumPy, Matplotlib | [📓 Open](<Assignment 2/Simulated_Driving_Agent_Behavior.ipynb>) |
+| 3 | 🧹 **Data Cleaning & Preprocessing** | Median / KNN imputation, IQR / Z-score outliers, scaler comparison pipeline | Pandas, scikit-learn | [📓 Open](<Assignment 3/Data_Cleaning_and_Preprocessing.ipynb>) |
+| 4 | 💰 **Vehicle Price Prediction** | Multi-factor depreciation analytics, Random Forest, Gradient Boosting | scikit-learn, Pandas | [📓 Open](<Assignment 4/Vehicle_Price_Prediction.ipynb>) |
+| 5 | 🔧 **Predictive Maintenance from Sensor Logs** | Sensor telemetry classification, class-balanced RF / GB, ROC-AUC | scikit-learn, Seaborn | [📓 Open](<Assignment 5/Predictive_Maintenance_from_Sensor_Logs.ipynb>) |
+| 6 | 🛑 **Traffic Sign Classification (CNN)** | Deep CNN *(Conv2D, BatchNorm, MaxPool, Dropout)*, 43 GTSRB classes | PyTorch, TorchVision | [📓 Open](<Assignment 6/Traffic_Sign_Classification_using_CNN.ipynb>) |
+| 7 | 🚶 **Pedestrian Detection (OpenCV)** | HOG + Dalal-Triggs linear SVM, multi-scale NMS | OpenCV, NumPy | [📓 Open](<Assignment 7/Pedestrian_Detection_using_OpenCV.ipynb>) |
+| 8 | 💬 **Sentiment Analysis (LSTM)** | Bidirectional LSTM, word embeddings, vehicle feedback sentiment | TensorFlow / Keras | [📓 Open](<Assignment 8/Sentiment_Analysis_using_LSTM.ipynb>) |
+| 9 | 📊 **Feature Importance Visualisation** | Explainable AI: impurity-based, permutation, SHAP, PDP | scikit-learn, SHAP | [📓 Open](<Assignment 9/Feature_Importance_Visualization.ipynb>) |
+| 10 | ⚙️ **MLOps Workflow Simulation** | MLflow tracking, model-registry quality gates, Dockerfile and CI/CD | MLflow, Docker | [📓 Open](<Assignment 10/MLOps_Workflow_Simulation.ipynb>) |
+
+---
+
+## 1. Quick start
+
+**In Colab (recommended):** open any notebook above in [Google Colab](https://colab.research.google.com/) and run all
+cells top to bottom.
+
+**Locally:**
+
+```bash
+git clone https://github.com/NeerajGupta18/applied-ai-ml-assignments.git
+cd applied-ai-ml-assignments
+pip install -r requirements.txt
+jupyter notebook
+```
+
+---
+
+## 📁 Project structure
 
 ```
-.
+applied-ai-ml-assignments/
 ├── Assignment 1/   → ML Model for Car Mileage Estimation
 ├── Assignment 2/   → Simulated Driving Agent Behavior
 ├── Assignment 3/   → Data Cleaning & Preprocessing Techniques
@@ -44,16 +78,26 @@ Ten end-to-end ML/DL/CV projects — regression, genetic algorithms, CNNs, LSTM 
 └── README.md
 ```
 
-## ▶️ How to Run
+---
 
-Each assignment is a self-contained, ready-to-run Jupyter/Colab notebook — open it directly in [Google Colab](https://colab.research.google.com/) and run all cells top to bottom. No manual dataset upload is required; data is either generated in-code or downloaded automatically from a public source within the notebook.
+## 🛠️ Tech stack
 
-```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
-pip install -r requirements.txt
-```
+| Area | Libraries |
+|------|-----------|
+| Data | Pandas · NumPy · SciPy |
+| Visualisation | Matplotlib · Seaborn |
+| Classical ML | scikit-learn |
+| Deep learning | PyTorch · TorchVision · TensorFlow / Keras |
+| Computer vision | OpenCV · imutils |
+| Explainability | SHAP |
+| MLOps | MLflow · Docker |
 
-## 🛠️ Tech Stack
+---
 
-Python · Scikit-Learn · PyTorch · TensorFlow/Keras · OpenCV · MLflow · Pandas · NumPy · Matplotlib · Seaborn · SHAP
+## 📍 Project status
+
+- ✅ All 10 assignments complete, one notebook each
+
+---
+
+<p align="center">Built with ☕ and 🧠 by <a href="https://github.com/NeerajGupta18">Neeraj Sudesh Gupta</a></p>
